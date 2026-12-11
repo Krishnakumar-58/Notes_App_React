@@ -26,6 +26,7 @@ const Notes = () => {
 
   return (
     <div className=' lg:flex h-screen bg-black text-white p-10'>
+      <h1>Developed By Krishna </h1>
         <form onSubmit={(e)=> {submitHandler(e)}} className='flex lg:w-1/2 items-start flex-col px-6 gap-4'>
             
             <h1 className='text-3xl font-bold'>Add Notes-</h1>
